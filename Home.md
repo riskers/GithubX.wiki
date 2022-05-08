@@ -1,1 +1,1 @@
-Welcome to the github-plus-extension wiki!
+Welcome to the GithubX wiki!
