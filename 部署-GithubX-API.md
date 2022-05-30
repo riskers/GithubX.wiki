@@ -14,6 +14,6 @@
 > docker-compose up -d
 ```
 
-3. 选择 「remote database」，并且填入的部署的地址
+3. 选择 「remote database」，并且填入 GithubX 部署的地址
 
 ![image](https://user-images.githubusercontent.com/5653652/171062304-b295d756-a570-4dd6-bd75-1be6d32a9c21.png)
